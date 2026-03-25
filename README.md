@@ -33,6 +33,13 @@ Some of the following stores require KYC / Identity verification. When we learn 
 
 **Asia-Pacific:**
 
+- [BitcoinVN](https://bitcoinvn.io/btm) [**NO KYC**] (💵) BTM (Bitcoin Teller Machine) locations in Vietnam:
+  - Big Pig BBQ & Beer — 46 Truong Son, Phuong 2, Tan Binh, HCMC
+  - Capone's Chicago Pizza — 8/3 Duong so 49B, Thao Dien, Quan 2, HCMC
+  - Green Box — 6 Le Van Mien, Thao Dien, Quan 2, HCMC
+  - Italiani's Pizza (Ben Thanh) — 46 Nguyen Thai Binh, D1, HCMC
+  - Italiani's Pizza (Han Thuyen) — 17 Han Thuyen, Ben Nghe, D1, HCMC
+  - Surf Hostel — 160 22/20 Hoang Hoa Tham, Phuong 9, Vung Tau
 - [Bitcoin Dealers](https://bitcoindealers.com.au/buy-bitcoins.html) (💵) Melbourne, Adelaide, & Sydney, Australia
 
 <hr />
